@@ -1,0 +1,9 @@
+vversion: '3.8'
+
+services:
+  fastapi-app:
+    build: .
+    container_name: fastapi-courses
+    ports:
+      - "80:8000"
+    restart: always
